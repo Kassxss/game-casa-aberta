@@ -1,0 +1,32 @@
+<html>
+  <body>
+    <style>
+    </style>
+    <div>
+      usuário
+      <input type="text" id="user"/>
+    </div>
+    <div>
+      classe
+      <input type="text" id="classroom"/>
+    </div>
+    <button onclick="cadastrarUsuario()">
+      cadastrar
+    </button>
+    <script>
+      function cadastrarUsuario() {
+        const user = document.getElementById("user").value;
+        const classroom = inputField = document.getElementById("classroom").value;
+
+        localStorage.setItem("user", user)
+        localStorage.setItem("classroom", classroom)
+        localStorage.setItem("score", 0)
+        window.location.href = 'game.html'; 
+      }
+      function score() {
+        const actualScore = localStorage.getItem("score")
+        localStorage.setItem("score", actualScore + 1)
+      }
+    </script>
+  </body>
+</html>
